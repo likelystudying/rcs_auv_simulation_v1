@@ -1,0 +1,44 @@
+{
+  "name": "survey",
+  "default_depth": 4.0,
+  "default_speed": 1.0,
+  "acceptance_radius": 2.0,
+  "tasks": [
+    {
+      "kind": "dive",
+      "params": {
+        "depth": 4.0
+      },
+      "name": "dive",
+      "timeout_s": 60
+    },
+    {
+      "kind": "survey",
+      "params": {
+        "origin": [
+          0,
+          0
+        ],
+        "width": 30,
+        "height": 20,
+        "spacing": 5,
+        "depth": 4.0,
+        "speed": 1.0
+      },
+      "name": "survey"
+    },
+    {
+      "kind": "hold",
+      "params": {
+        "duration": 10
+      },
+      "name": "hold"
+    },
+    {
+      "kind": "surface",
+      "params": {},
+      "name": "surface",
+      "timeout_s": 120
+    }
+  ]
+}

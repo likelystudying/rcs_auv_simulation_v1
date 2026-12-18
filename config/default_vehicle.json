@@ -1,0 +1,174 @@
+{
+  "name": "pi-auv",
+  "hull": {
+    "mass_kg": 12.0,
+    "buoyancy_n": 119.0,
+    "length_m": 0.9,
+    "radius_m": 0.08,
+    "center_of_buoyancy": [
+      0.0,
+      0.0,
+      -0.05
+    ],
+    "inertia": [
+      0.04,
+      0.6,
+      0.6
+    ],
+    "linear_drag": [
+      4.0,
+      12.0,
+      12.0,
+      0.8,
+      4.0,
+      4.0
+    ],
+    "quadratic_drag": [
+      8.0,
+      30.0,
+      30.0,
+      0.2,
+      2.0,
+      2.0
+    ],
+    "added_mass": [
+      1.0,
+      6.0,
+      6.0,
+      0.01,
+      0.3,
+      0.3
+    ],
+    "fin_lift": 30.0,
+    "fin_lever_m": 0.4
+  },
+  "battery": {
+    "cells": 4,
+    "capacity_ah": 10.0,
+    "cell_full_v": 4.2,
+    "cell_empty_v": 3.3,
+    "internal_resistance_ohm": 0.05,
+    "idle_current_a": 0.8
+  },
+  "control": {
+    "rate_hz": 20.0,
+    "depth_kp": 40.0,
+    "depth_ki": 2.0,
+    "depth_kd": 20.0,
+    "heading_kp": 3.0,
+    "heading_ki": 0.05,
+    "heading_kd": 1.0,
+    "surge_kp": 25.0,
+    "surge_ki": 4.0,
+    "surge_kd": 0.0,
+    "pitch_kp": 6.0,
+    "pitch_kd": 1.5,
+    "max_surge_mps": 1.5
+  },
+  "safety": {
+    "max_depth_m": 30.0,
+    "min_altitude_m": 1.0,
+    "battery_warn_soc": 0.3,
+    "battery_abort_soc": 0.15,
+    "watchdog_timeout_s": 1.0,
+    "max_mission_time_s": 3600.0,
+    "geofence_radius_m": 500.0,
+    "max_pitch_rad": 0.8,
+    "max_roll_rad": 0.8
+  },
+  "environment": {
+    "water_density": 1025.0,
+    "surface_pressure_pa": 101325.0,
+    "seafloor_depth_m": 40.0,
+    "current_ned": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "current_noise": 0.0,
+    "water_temp_c": 12.0,
+    "seed": 1
+  },
+  "noise": {
+    "accel_std": 0.02,
+    "gyro_std": 0.002,
+    "gyro_bias_walk": 1e-05,
+    "mag_std": 0.5,
+    "depth_std": 0.01,
+    "sonar_std": 0.05,
+    "sonar_max_range_m": 30.0,
+    "sonar_dropout_prob": 0.0
+  },
+  "thrusters": [
+    {
+      "name": "port",
+      "channel": 0,
+      "position": [
+        -0.35,
+        -0.12,
+        0.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "max_thrust_n": 30.0,
+      "min_thrust_n": -25.0,
+      "reversed": false
+    },
+    {
+      "name": "starboard",
+      "channel": 1,
+      "position": [
+        -0.35,
+        0.12,
+        0.0
+      ],
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "max_thrust_n": 30.0,
+      "min_thrust_n": -25.0,
+      "reversed": false
+    },
+    {
+      "name": "vertical_fwd",
+      "channel": 2,
+      "position": [
+        0.25,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "max_thrust_n": 30.0,
+      "min_thrust_n": -25.0,
+      "reversed": false
+    },
+    {
+      "name": "vertical_aft",
+      "channel": 3,
+      "position": [
+        -0.25,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "max_thrust_n": 30.0,
+      "min_thrust_n": -25.0,
+      "reversed": false
+    }
+  ],
+  "sim_dt": 0.01,
+  "telemetry_dir": null
+}

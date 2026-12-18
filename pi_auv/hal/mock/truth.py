@@ -1,0 +1,29 @@
+"""Protocol through which mock sensors observe the simulated world."""
+
+from __future__ import annotations
+
+from typing import Protocol
+
+import numpy as np
+
+from pi_auv.types import Pose, Twist
+
+
+class TruthProvider(Protocol):
+    def now(self) -> float: ...
+
+    def true_pose(self) -> Pose: ...
+
+    def true_twist(self) -> Twist: ...
+
+    def true_specific_force(self) -> np.ndarray: ...
+
+    def true_pressure(self) -> float: ...
+
+    def true_altitude(self) -> float | None: ...
+
+    def water_temperature(self) -> float: ...
+
+    def flooded(self) -> bool: ...
+
+    def electrical_load(self) -> float: ...

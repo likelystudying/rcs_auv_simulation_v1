@@ -1,0 +1,66 @@
+{
+  "name": "square",
+  "default_depth": 3,
+  "default_speed": 1.0,
+  "acceptance_radius": 2.0,
+  "tasks": [
+    {
+      "kind": "dive",
+      "params": {
+        "depth": 3
+      },
+      "name": "dive",
+      "timeout_s": 60
+    },
+    {
+      "kind": "goto",
+      "params": {
+        "x": 20,
+        "y": 0.0,
+        "depth": 3,
+        "speed": 1.0
+      },
+      "name": "goto",
+      "timeout_s": 80.0
+    },
+    {
+      "kind": "goto",
+      "params": {
+        "x": 20,
+        "y": 20,
+        "depth": 3,
+        "speed": 1.0
+      },
+      "name": "goto",
+      "timeout_s": 80.0
+    },
+    {
+      "kind": "goto",
+      "params": {
+        "x": 0.0,
+        "y": 20,
+        "depth": 3,
+        "speed": 1.0
+      },
+      "name": "goto",
+      "timeout_s": 80.0
+    },
+    {
+      "kind": "goto",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "depth": 3,
+        "speed": 1.0
+      },
+      "name": "goto",
+      "timeout_s": 80.0
+    },
+    {
+      "kind": "surface",
+      "params": {},
+      "name": "surface",
+      "timeout_s": 120
+    }
+  ]
+}

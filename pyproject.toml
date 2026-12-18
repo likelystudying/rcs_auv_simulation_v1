@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi-auv-sim"
+version = "0.1.0"
+description = "Skeleton autonomous underwater vehicle stack for Raspberry Pi with fully simulated hardware"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+pi-auv = "pi_auv.runtime.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pi_auv*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
