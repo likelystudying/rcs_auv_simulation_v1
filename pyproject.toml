@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Skeleton autonomous underwater vehicle stack for Raspberry Pi with fully simulated hardware"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
 dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]

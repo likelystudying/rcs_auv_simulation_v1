@@ -1,4 +1,7 @@
-# pi-auv-sim
+# rcs_auv_simulation_v1
+
+Repository: https://github.com/likelystudying/rcs_auv_simulation_v1
+(Python package name: `pi-auv-sim`, import name: `pi_auv`)
 
 Skeleton software stack for a small autonomous underwater vehicle (AUV) meant
 to run on a Raspberry Pi. All hardware is simulated: thrusters, IMU, pressure
@@ -62,3 +65,7 @@ Physics runs at `sim_dt` (100 Hz default), the vehicle loop at `control.rate_hz`
   with kinds `dropout`, `stuck`, `bias`, `noise`, `flood`, `dead`.
 
 No machine-learning models are included; every module uses classical algorithms.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
